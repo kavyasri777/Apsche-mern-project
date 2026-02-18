@@ -27,6 +27,19 @@
 .App-link {
   color: #61dafb;
 }
+.book-img {
+  height: 300px;
+  object-fit: cover;
+}
+
+.book-card {
+  transition: transform 0.3s ease;
+}
+
+.book-card:hover {
+  transform: scale(1.05);
+}
+
 
 @keyframes App-logo-spin {
   from {
